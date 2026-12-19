@@ -1,3 +1,4 @@
+// 수능수학 적분법 문제은행 — 213문제 (R:14 감수완료, U:199 미감수)
 const QUESTION_BANK = [
   {
     "_type": "integral_basic",
@@ -1772,25 +1773,6 @@ const QUESTION_BANK = [
     "_source": "generate_300_v2"
   },
   {
-    "type": "치환적분법 - 기본",
-    "difficulty": "lv1",
-    "problem": "$\\int (3x+2)^5 \\, dx$를 구하시오.",
-    "answerType": "multiple_choice",
-    "choices": [
-      "① $\\frac{(3x+2)^6}{18} + C$",
-      "② $\\frac{(3x+2)^6}{12} + C$",
-      "③ $\\frac{(3x+2)^6}{6} + C$",
-      "④ $\\frac{(3x+2)^6}{3} + C$",
-      "⑤ $(3x+2)^6 + C$"
-    ],
-    "answer": 0,
-    "explanation": "**[핵심 개념]**\n치환적분을 이용한 부정적분 계산입니다. $(ax+b)^n$ 형태의 적분은 $u = ax+b$로 치환하여 계산합니다. \n일반적으로 $\\int (ax+b)^n dx = \\frac{(ax+b)^{n+1}}{a(n+1)} + C$ 공식을 사용합니다.\n\n**[풀이]**\n$u = 3x+2$로 치환하면 $\\frac{du}{dx} = 3$이므로 $du = 3dx$, 즉 $dx = \\frac{1}{3}du$입니다.\n\n$$\\int (3x+2)^5 dx = \\int u^5 \\cdot \\frac{1}{3} du = \\frac{1}{3} \\int u^5 du$$\n\n$u^5$을 적분하면:\n$$\\frac{1}{3} \\int u^5 du = \\frac{1}{3} \\cdot \\frac{u^6}{6} + C = \\frac{u^6}{18} + C$$\n\n$u = 3x+2$를 다시 대입하면:\n$$\\int (3x+2)^5 dx = \\frac{(3x+2)^6}{18} + C$$\n\n**[정답 확인]**\n미분으로 검증: $\\frac{d}{dx}\\left[\\frac{(3x+2)^6}{18}\\right] = \\frac{1}{18} \\cdot 6(3x+2)^5 \\cdot 3 = (3x+2)^5$ ✓\n\n**[오답 분석]**\n- ② $\\frac{(3x+2)^6}{12} + C$: 미분계수 3을 한 번만 반영한 경우\n- ③ $\\frac{(3x+2)^6}{6} + C$: 치환을 고려하지 않고 단순히 지수만 올린 경우\n- ④ $\\frac{(3x+2)^6}{3} + C$: 분자의 미분계수만 반영한 경우\n- ⑤ $(3x+2)^6 + C$: 적분 과정을 완전히 무시한 경우\n\n**[핵심 포인트]**\n합성함수 적분 시 체인룰의 역과정을 적용해야 합니다. 특히 선형함수 $ax+b$의 경우 항상 $\\frac{1}{a}$를 곱해주어야 함을 기억하세요.",
-    "_type": "integral_basic",
-    "_qid": "U-0077",
-    "_reviewed": false,
-    "_source": "generate_300_v2"
-  },
-  {
     "type": "치환적분 - 삼각함수 합성",
     "difficulty": "lv3",
     "problem": "$\\int \\sin(4x-\\pi) \\, dx$를 구하시오.",
@@ -1828,25 +1810,6 @@ const QUESTION_BANK = [
     "_reviewed": true,
     "_source": "generate_300_v2",
     "_review_note": "재검증 정답수정: 1→0"
-  },
-  {
-    "type": "치환적분법 기본",
-    "difficulty": "lv1",
-    "problem": "다음 부정적분을 구하시오.\n$$\\int (3x+2)^5 \\, dx$$",
-    "answerType": "multiple_choice",
-    "choices": [
-      "① $\\frac{1}{18}(3x+2)^6 + C$",
-      "② $\\frac{1}{12}(3x+2)^6 + C$",
-      "③ $\\frac{1}{6}(3x+2)^6 + C$",
-      "④ $\\frac{1}{3}(3x+2)^6 + C$",
-      "⑤ $(3x+2)^6 + C$"
-    ],
-    "answer": 0,
-    "explanation": "**[핵심 개념]**\n치환적분(합성함수의 적분)을 이용하여 부정적분을 구하는 문제입니다.\n- 기본 공식: $\\int u^n \\, du = \\frac{u^{n+1}}{n+1} + C$ (단, $n \\neq -1$)\n- 치환적분: $f(ax+b)$ 형태일 때, $u = ax+b$로 놓으면 $du = a \\, dx$이므로 $dx = \\frac{1}{a} du$\n\n**[풀이]**\n\n**Step 1: 치환 설정**\n$u = 3x + 2$로 놓으면\n$$\\frac{du}{dx} = 3 \\quad \\Rightarrow \\quad dx = \\frac{1}{3} du$$\n\n**Step 2: 적분식 변환**\n$$\\int (3x+2)^5 \\, dx = \\int u^5 \\cdot \\frac{1}{3} \\, du = \\frac{1}{3} \\int u^5 \\, du$$\n\n**Step 3: 부정적분 계산**\n$$\\frac{1}{3} \\int u^5 \\, du = \\frac{1}{3} \\cdot \\frac{u^6}{6} + C = \\frac{u^6}{18} + C$$\n\n**Step 4: 역치환**\n$u = 3x+2$를 대입하면\n$$\\int (3x+2)^5 \\, dx = \\frac{(3x+2)^6}{18} + C = \\frac{1}{18}(3x+2)^6 + C$$\n\n**[정답 확인]**\n미분으로 검증: $\\frac{d}{dx}\\left[\\frac{1}{18}(3x+2)^6\\right] = \\frac{1}{18} \\cdot 6(3x+2)^5 \\cdot 3 = (3x+2)^5$ ✓\n\n**정답: ①번**\n\n**[오답 분석]**\n- **②번** $\\frac{1}{12}(3x+2)^6 + C$: 미분하면 $\\frac{1}{12} \\cdot 6 \\cdot 3 = \\frac{3}{2}(3x+2)^5$로 원함수와 맞지 않음\n- **③번** $\\frac{1}{6}(3x+2)^6 + C$: 미분하면 $\\frac{1}{6} \\cdot 6 \\cdot 3 = 3(3x+2)^5$로 계수가 맞지 않음\n- **④, ⑤번**: 더 큰 계수로 치환적분에서 $\\frac{1}{3}$ 인수를 무시한 오류\n\n**[핵심 포인트]**\n- 합성함수 적분 시 **$dx = \\frac{1}{a} du$의 $\\frac{1}{a}$ 인수를 반드시 포함**해야 함\n- $(ax+b)^n$ 형태는 $\\frac{1}{a(n+1)}(ax+b)^{n+1} + C$로 외우면 빠름",
-    "_type": "integral_basic",
-    "_qid": "U-0082",
-    "_reviewed": false,
-    "_source": "generate_300_v2"
   },
   {
     "type": "적분 공식 응용",
@@ -2023,26 +1986,6 @@ const QUESTION_BANK = [
     "_reviewed": true,
     "_source": "generate_300_v2",
     "_review_note": "재검증 정답수정: 0→2"
-  },
-  {
-    "type": "회전체의 부피",
-    "difficulty": "lv2",
-    "problem": "곡선 $y = \\sqrt{x}$를 $x$축 중심으로 $x=0$부터 $x=4$까지 회전시킨 회전체의 부피를 구하시오.",
-    "answerType": "multiple_choice",
-    "choices": [
-      "① $4\\pi$",
-      "② $8\\pi$",
-      "③ $12\\pi$",
-      "④ $16\\pi$",
-      "⑤ $20\\pi$"
-    ],
-    "answer": 1,
-    "explanation": "**[핵심 개념]**\n곡선을 축 중심으로 회전시킨 회전체의 부피는 원판 방법(disk method)을 사용합니다. $x$축 중심으로 $x=a$부터 $x=b$까지 곡선 $y=f(x)$를 회전시킨 회전체의 부피는:\n$$V = \\pi \\int_a^b [f(x)]^2 dx$$\n이 공식은 각 $x$ 위치에서 반지름이 $f(x)$인 원판의 넓이 $\\pi[f(x)]^2$를 적분하는 원리입니다.\n\n**[풀이]**\n주어진 곡선은 $y = \\sqrt{x}$이고, $x$축 중심으로 $x=0$부터 $x=4$까지 회전시킵니다.\n\n회전체의 부피 공식을 적용하면:\n$$V = \\pi \\int_0^4 (\\sqrt{x})^2 dx$$\n\n$(\\sqrt{x})^2 = x$이므로:\n$$V = \\pi \\int_0^4 x dx$$\n\n부정적분을 계산하면:\n$$\\int x dx = \\frac{x^2}{2}$$\n\n정적분을 계산합니다:\n$$V = \\pi \\left[ \\frac{x^2}{2} \\right]_0^4$$\n\n$$V = \\pi \\left( \\frac{4^2}{2} - \\frac{0^2}{2} \\right)$$\n\n$$V = \\pi \\left( \\frac{16}{2} - 0 \\right)$$\n\n$$V = \\pi \\cdot 8 = 8\\pi$$\n\n**💡 포인트:** 회전체 부피 공식에서 $[f(x)]^2$ 형태로 제곱하는 것이 중요합니다. 이 문제에서 $(\\sqrt{x})^2 = x$로 간단히 정리되어 적분이 용이해집니다.",
-    "_type": "integral_app",
-    "_qid": "U-0104",
-    "_reviewed": true,
-    "_source": "generate_300_v2",
-    "_review_note": "재검증 정답수정: 2→1"
   },
   {
     "type": "적분과 미분의 관계 종합",
