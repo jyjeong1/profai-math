@@ -92,7 +92,7 @@ const QUESTION_BANK = [
     ],
     "answer": 2,
     "answerType": "choice",
-    "explanation": "<strong class=\"step-label\">1. 풀이 방향</strong>\nA와 B 사이에 두 사람이 있다는 것은 두 사람의 자리 번호 차가 3이라는 뜻이다.\n\n<strong class=\"step-label\">2. 단계별 풀이</strong>\n왼쪽 자리의 번호는 1,2,3,4이고 오른쪽은 각각 4,5,6,7이다.\n두 자리의 A,B 순서는 2가지이다.\n나머지 5명의 배치는 5!=120가지이므로 4×2×120=960이다.\n\n<strong class=\"step-label caution\">3. 실수 방지</strong>\n두 자리 사이의 인원 수와 자리 번호 차를 혼동하지 않는다.\n\n<strong class=\"final-answer\">정답: ③ 960</strong>",
+    "explanation": "<strong class=\"step-label\">1. 핵심 개념</strong>\n\"A와 B 사이에 정확히 2명\"이란, 일렬로 세울 때 A와 B가 양 끝에 있고 그 사이에 2개의 자리가 있다는 뜻입니다.\n예를 들어 A□□B처럼 A와 B 사이에 칸이 2개인 배치입니다.\n이때 A와 B의 자리 번호 차이는 3이 됩니다 (사이의 2명 + 1).\n\n<strong class=\"step-label\">2. A와 B의 위치 정하기</strong>\n7개의 자리에서 번호 차가 3인 쌍을 찾습니다.\n(1,4), (2,5), (3,6), (4,7) → <strong>4가지</strong>\n\n<strong class=\"step-label\">3. A와 B의 배치</strong>\n각 쌍에서 누가 왼쪽이고 누가 오른쪽인지 정합니다.\n예: (1,4)라면 A가 1번·B가 4번 또는 A가 4번·B가 1번\n→ <strong>2가지</strong>\n\n<strong class=\"step-label\">4. 나머지 5명 배치</strong>\nA와 B가 차지한 2자리를 제외하면 5자리가 남습니다.\n나머지 5명을 이 5자리에 배치하는 경우의 수는\n$$5! = 5 \\times 4 \\times 3 \\times 2 \\times 1 = 120$$\n\n<strong class=\"step-label\">5. 최종 계산</strong>\n$$4 \\times 2 \\times 120 = 960$$\n\n<strong class=\"step-label caution\">6. 실수 방지</strong>\n\"사이에 2명\" → 자리 번호 차이는 <strong>3</strong>입니다 (2가 아님!).\n번호 차이를 2로 잡으면 사이에 1명만 있는 경우를 세게 되어 오답이 됩니다.\n\n<strong class=\"step-label\">7. 오답 분석</strong>\n① 480: 위치 쌍을 2가지만 센 경우 (2×2×120)\n② 720: A,B 순서를 고려하지 않고 3을 곱한 경우\n④ 1200: 위치 쌍을 5가지로 잘못 센 경우\n⑤ 1440: 번호 차 2인 경우(5쌍)까지 포함한 경우\n\n<strong class=\"final-answer\">정답: ③ 960</strong>",
     "_source": "original"
   },
   {
