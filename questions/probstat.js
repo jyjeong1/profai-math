@@ -1,4 +1,4 @@
-// 수능수학 확률과통계 문제은행 — 363문제 (정밀검증 완료)
+// 수능수학 확률과통계 문제은행 — 351문제 (정밀검증 완료)
 const QUESTION_BANK = [
   {
     "_qid": "R-0001",
@@ -2167,25 +2167,6 @@ const QUESTION_BANK = [
     "_source": "original"
   },
   {
-    "_qid": "R-0182",
-    "difficulty": "lv1",
-    "_reviewed": true,
-    "_type": "binomial",
-    "type": "이항정리",
-    "problem": "$(x + 1)^8$의 전개식에서 $x^5$의 계수를 구하시오.",
-    "choices": [
-      "① 46",
-      "② 56",
-      "③ 59",
-      "④ 60",
-      "⑤ 66"
-    ],
-    "answer": 1,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\n여덟 인수 중 다섯 개에서 x를 선택한다.\n$\\binom{8}{5}=56$\n<strong>정답: ② 56</strong>",
-    "_source": "original"
-  },
-  {
     "_qid": "R-0184",
     "difficulty": "lv1",
     "_reviewed": true,
@@ -3380,25 +3361,6 @@ const QUESTION_BANK = [
     "answer": 2,
     "answerType": "choice",
     "explanation": "<strong>풀이</strong>\n독립인 사건의 여사건도 독립이므로 두 여사건의 확률을 곱한다.\n$\\frac{3}{5}\\times \\frac{2}{3}=\\frac{2}{5}$\n<strong>정답: ③ \\(\\dfrac{2}{5}\\)</strong>",
-    "_source": "original"
-  },
-  {
-    "_qid": "R-0511",
-    "difficulty": "lv3",
-    "_reviewed": true,
-    "_type": "prob_basic",
-    "type": "확률 덧셈·곱셈",
-    "problem": "1부터 9까지의 자연수가 하나씩 적힌 9장의 카드 중에서 3장을 동시에 뽑을 때, 뽑은 카드에 적힌 수가 모두 홀수일 확률은?",
-    "choices": [
-      "① \\(\\dfrac{5}{42}\\)",
-      "② \\(\\dfrac{1}{6}\\)",
-      "③ \\(\\dfrac{5}{21}\\)",
-      "④ \\(\\dfrac{2}{7}\\)",
-      "⑤ \\(\\dfrac{1}{3}\\)"
-    ],
-    "answer": 0,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\n홀수 다섯 개 중 세 개를 선택하는 경우를 전체 조합으로 나눈다.\n$\\frac{\\binom{5}{3}}{\\binom{9}{3}}=\\frac{5}{42}$\n<strong>정답: ① \\(\\dfrac{5}{42}\\)</strong>",
     "_source": "original"
   },
   {
@@ -5074,63 +5036,6 @@ const QUESTION_BANK = [
     "_source": "original"
   },
   {
-    "_qid": "R-0310",
-    "difficulty": "lv1",
-    "_reviewed": true,
-    "_type": "normal_dist",
-    "type": "정규분포",
-    "problem": "확률변수 $X$가 정규분포 $N(80, 6^2)$을 따를 때, $X = 92$를 표준화한 값을 구하시오. (정수로 답하시오.)",
-    "choices": [
-      "① -3",
-      "② 1",
-      "③ 2",
-      "④ 4",
-      "⑤ 6"
-    ],
-    "answer": 2,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\n관측값에서 평균을 빼고 표준편차로 나눈다.\n<strong>정답: ③ 2</strong>",
-    "_source": "original"
-  },
-  {
-    "_qid": "R-0311",
-    "difficulty": "lv1",
-    "_reviewed": true,
-    "_type": "normal_dist",
-    "type": "정규분포",
-    "problem": "확률변수 $X$가 정규분포 $N(\\mu, \\sigma^2)$을 따르고, $P(X \\leq 30) = P(X \\geq 70)$일 때, $\\mu$의 값을 구하시오.",
-    "choices": [
-      "① 40",
-      "② 46",
-      "③ 50",
-      "④ 53",
-      "⑤ 55"
-    ],
-    "answer": 2,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\n양쪽 꼬리의 확률이 같으므로 대칭의 중심은 두 수의 중점이다.\n<strong>정답: ③ 50</strong>",
-    "_source": "original"
-  },
-  {
-    "_qid": "R-0312",
-    "difficulty": "lv1",
-    "_reviewed": true,
-    "_type": "normal_dist",
-    "type": "정규분포",
-    "problem": "확률변수 $X$가 정규분포 $N(40, 8^2)$을 따를 때, $X = 24$에 대한 표준화 값을 구하시오.",
-    "choices": [
-      "① -7",
-      "② -6",
-      "③ -2",
-      "④ -1",
-      "⑤ 3"
-    ],
-    "answer": 2,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\n평균을 빼고 표준편차로 나눈다.\n<strong>정답: ③ -2</strong>",
-    "_source": "original"
-  },
-  {
     "_qid": "R-0314",
     "difficulty": "lv2",
     "_reviewed": true,
@@ -5223,25 +5128,6 @@ const QUESTION_BANK = [
     "answer": 3,
     "answerType": "choice",
     "explanation": "<strong>풀이</strong>\n180과 240을 표준화하면 각각 −1과 2이다. 표의 두 값을 더해 10000을 곱한다.\n<strong>정답: ④ 8185</strong>",
-    "_source": "original"
-  },
-  {
-    "_qid": "R-0319",
-    "difficulty": "lv2",
-    "_reviewed": true,
-    "_type": "normal_dist",
-    "type": "정규분포",
-    "problem": "확률변수 $X$가 정규분포 $N(50, 10^2)$을 따르는 모집단에서 $X$의 값이 70 이상인 비율은 전체의 약 몇 %인가? (정수로 답하시오.)\n\n[표준정규분포표: $P(0 \\leq Z \\leq 2) = 0.4772$]",
-    "choices": [
-      "① -2",
-      "② -1",
-      "③ 0",
-      "④ 2",
-      "⑤ 4"
-    ],
-    "answer": 3,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\n70의 표준화 값은 2이다. 꼬리 확률 0.0228은 2.28%이고 정수로 반올림하면 2%이다.\n<strong>정답: ④ 2</strong>",
     "_source": "original"
   },
   {
@@ -5416,25 +5302,6 @@ const QUESTION_BANK = [
     "_source": "original"
   },
   {
-    "_qid": "R-0330",
-    "difficulty": "lv4",
-    "_reviewed": true,
-    "_type": "normal_dist",
-    "type": "정규분포",
-    "problem": "독립인 확률변수 $X \\sim N(100, 6^2)$, $Y \\sim N(80, 8^2)$에 대해, $W = X - Y$일 때 $P(W \\geq 30)$의 값은?\n\n[표준정규분포표: $P(0 \\leq Z \\leq 1) = 0.3413$]",
-    "choices": [
-      "① 0.0228",
-      "② 0.1587",
-      "③ 0.3413",
-      "④ 0.5",
-      "⑤ 0.8413"
-    ],
-    "answer": 1,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\n차의 평균은 20, 분산은 36+64=100이다. 30의 표준화 값은 1이다.\n<strong>정답: ② 0.1587</strong>",
-    "_source": "original"
-  },
-  {
     "_qid": "R-0331",
     "difficulty": "lv4",
     "_reviewed": true,
@@ -5546,25 +5413,6 @@ const QUESTION_BANK = [
     "answer": 3,
     "answerType": "choice",
     "explanation": "<strong>풀이</strong>\nY≤130은 X≤60과 동치이다. 60을 표준화하면 1이다.\n<strong>정답: ④ 8413</strong>",
-    "_source": "original"
-  },
-  {
-    "_qid": "R-0541",
-    "difficulty": "lv2",
-    "_reviewed": true,
-    "_type": "normal_dist",
-    "type": "정규분포",
-    "problem": "확률변수 \\(X\\)가 정규분포 \\(N(50, 5^2)\\)를 따를 때, \\(P(45 \\leq X \\leq 60)\\)의 값을 표준정규분포표를 이용하여 구하시오. (단, \\(P(0 \\leq Z \\leq 1) = 0.3413\\), \\(P(0 \\leq Z \\leq 2) = 0.4772\\))",
-    "choices": [
-      "① 0.6826",
-      "② 0.7745",
-      "③ 0.8185",
-      "④ 0.8413",
-      "⑤ 0.9544"
-    ],
-    "answer": 2,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\n45와 60을 표준화하면 −1과 2이므로 대칭을 이용해 표의 두 값을 더한다.\n<strong>정답: ③ 0.8185</strong>",
     "_source": "original"
   },
   {
@@ -5720,25 +5568,6 @@ const QUESTION_BANK = [
     "_source": "original"
   },
   {
-    "_qid": "R-0337",
-    "difficulty": "lv1",
-    "_reviewed": true,
-    "_type": "estimation",
-    "type": "통계적 추정",
-    "problem": "어느 공장에서 생산되는 제품의 무게는 정규분포 $N(m, 4^2)$을 따른다고 한다. 이 공장에서 생산된 제품 중 64개를 임의추출하여 표본평균을 구했더니 $\\bar{X} = 50$이었다. 모평균 $m$에 대한 신뢰도 95%의 신뢰구간을 구하면? (단, $z_{0.025} = 1.96$)",
-    "choices": [
-      "① 49.02 ≤ m ≤ 50.98",
-      "② 49.51 ≤ m ≤ 50.49",
-      "③ 48.04 ≤ m ≤ 51.96",
-      "④ 49.18 ≤ m ≤ 50.82",
-      "⑤ 49.75 ≤ m ≤ 50.25"
-    ],
-    "answer": 0,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\n표준오차는 4/8=0.5이고 오차한계는 0.98이다. 중심 50에서 더하고 뺀다.\n<strong>정답: ① 49.02 ≤ m ≤ 50.98</strong>",
-    "_source": "original"
-  },
-  {
     "_qid": "R-0338",
     "difficulty": "lv1",
     "_reviewed": true,
@@ -5774,44 +5603,6 @@ const QUESTION_BANK = [
     "answer": 0,
     "answerType": "choice",
     "explanation": "<strong>풀이</strong>\n표준오차는 10/5=2이고 오차한계는 3.92이다. 중심 80에서 더하고 뺀다.\n<strong>정답: ① 76.08 ≤ m ≤ 83.92</strong>",
-    "_source": "original"
-  },
-  {
-    "_qid": "R-0340",
-    "difficulty": "lv1",
-    "_reviewed": true,
-    "_type": "estimation",
-    "type": "통계적 추정",
-    "problem": "정규분포 $N(m, 8^2)$을 따르는 모집단에서 크기 $n = 16$인 표본을 임의추출하여 표본평균을 구했더니 $\\bar{X} = 45$이었다. 모평균 $m$에 대한 신뢰도 95%의 신뢰구간을 구하면? (단, $z_{0.025} = 1.96$)",
-    "choices": [
-      "① 41.08 ≤ m ≤ 48.92",
-      "② 42.55 ≤ m ≤ 47.45",
-      "③ 43.04 ≤ m ≤ 46.96",
-      "④ 40.84 ≤ m ≤ 49.16",
-      "⑤ 44.02 ≤ m ≤ 45.98"
-    ],
-    "answer": 0,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\n표준오차는 8/4=2이고 오차한계는 3.92이다. 중심 45에서 더하고 뺀다.\n<strong>정답: ① 41.08 ≤ m ≤ 48.92</strong>",
-    "_source": "original"
-  },
-  {
-    "_qid": "R-0341",
-    "difficulty": "lv1",
-    "_reviewed": true,
-    "_type": "estimation",
-    "type": "통계적 추정",
-    "problem": "정규분포 $N(m, 3^2)$을 따르는 모집단에서 크기 $n = 9$인 표본을 임의추출하여 표본평균을 구했더니 $\\bar{X} = 20$이었다. 모평균 $m$에 대한 신뢰도 99%의 신뢰구간을 구하면? (단, $z_{0.005} = 2.58$)",
-    "choices": [
-      "① 17.42 ≤ m ≤ 22.58",
-      "② 18.14 ≤ m ≤ 21.86",
-      "③ 19.14 ≤ m ≤ 20.86",
-      "④ 17.84 ≤ m ≤ 22.16",
-      "⑤ 18.42 ≤ m ≤ 21.58"
-    ],
-    "answer": 0,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\n표준오차는 3/3=1이고 오차한계는 2.58이다. 중심 20에서 더하고 뺀다.\n<strong>정답: ① 17.42 ≤ m ≤ 22.58</strong>",
     "_source": "original"
   },
   {
@@ -5964,25 +5755,6 @@ const QUESTION_BANK = [
     "answer": 1,
     "answerType": "choice",
     "explanation": "<strong>풀이</strong>\n두 오차한계의 차이는 임계값 차이와 공통 표준오차의 곱이다.\n<strong>정답: ② 0.62</strong>",
-    "_source": "original"
-  },
-  {
-    "_qid": "R-0352",
-    "difficulty": "lv2",
-    "_reviewed": true,
-    "_type": "estimation",
-    "type": "통계적 추정",
-    "problem": "정규분포 $N(m, \\sigma^2)$을 따르는 모집단에서 크기 $n = 49$인 표본을 임의추출하여 모평균 $m$에 대한 신뢰도 95%의 신뢰구간을 구했더니 $a \\leq m \\leq b$이었다. $b - a = 5.6$일 때, $\\sigma$의 값은? (단, $z_{0.025} = 1.96$)",
-    "choices": [
-      "① 5",
-      "② 7",
-      "③ 10",
-      "④ 14",
-      "⑤ 20"
-    ],
-    "answer": 2,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\n길이 2×1.96×σ/7=5.6을 풀면 σ=10이다.\n<strong>정답: ③ 10</strong>",
     "_source": "original"
   },
   {
