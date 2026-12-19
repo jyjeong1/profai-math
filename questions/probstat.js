@@ -1,4 +1,4 @@
-// 수능수학 확률과통계 문제은행 — 383문제 (정밀검증 완료)
+// 수능수학 확률과통계 문제은행 — 365문제 (정밀검증 완료)
 const QUESTION_BANK = [
   {
     "_qid": "R-0001",
@@ -172,25 +172,6 @@ const QUESTION_BANK = [
     "_source": "original"
   },
   {
-    "_qid": "R-0082",
-    "difficulty": "lv1",
-    "_reviewed": true,
-    "_type": "permutation",
-    "type": "순열",
-    "problem": "숫자 1, 2, 3, 4, 5를 모두 사용하여 만들 수 있는 다섯 자리 자연수의 개수를 구하시오.",
-    "choices": [
-      "① 110",
-      "② 115",
-      "③ 118",
-      "④ 120",
-      "⑤ 124"
-    ],
-    "answer": 3,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\n서로 다른 5개 숫자를 모두 배열한다.\n$5!=120$\n<strong>정답: ④ 120</strong>",
-    "_source": "original"
-  },
-  {
     "_qid": "R-0083",
     "difficulty": "lv1",
     "_reviewed": true,
@@ -302,25 +283,6 @@ const QUESTION_BANK = [
     "answer": 2,
     "answerType": "choice",
     "explanation": "<strong>풀이</strong>\n친구를 고정하고 선물의 배정을 배열로 센다.\n$4!=24$\n<strong>정답: ③ 24</strong>",
-    "_source": "original"
-  },
-  {
-    "_qid": "R-0089",
-    "difficulty": "lv2",
-    "_reviewed": true,
-    "_type": "permutation",
-    "type": "순열",
-    "problem": "부모 2명과 자녀 3명이 일렬로 서는데, 부모 2명이 반드시 이웃하여 서는 경우의 수를 구하시오.",
-    "choices": [
-      "① 12",
-      "② 24",
-      "③ 36",
-      "④ 48",
-      "⑤ 60"
-    ],
-    "answer": 3,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\n부모를 한 묶음으로 보아 4개 단위를 배열하고 부모의 내부 순서를 정한다.\n$4!\\times 2=48$\n<strong>정답: ④ 48</strong>",
     "_source": "original"
   },
   {
@@ -628,25 +590,6 @@ const QUESTION_BANK = [
     "_source": "original"
   },
   {
-    "_qid": "R-0108",
-    "difficulty": "lv4",
-    "_reviewed": true,
-    "_type": "permutation",
-    "type": "순열",
-    "problem": "집합 $\\{1, 2, 3, 4, 5, 6\\}$의 원소를 일렬로 나열할 때, 짝수끼리는 크기 순서대로(왼쪽에서 오른쪽으로 증가) 나열되는 경우의 수를 구하시오.",
-    "choices": [
-      "① 119",
-      "② 120",
-      "③ 121",
-      "④ 125",
-      "⑤ 130"
-    ],
-    "answer": 1,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\n짝수 세 개의 상대적 순서 여섯 가지 중 오름차순 한 가지만 허용된다.\n$\\frac{6!}{3!}=120$\n<strong>정답: ② 120</strong>",
-    "_source": "original"
-  },
-  {
     "_qid": "R-0110",
     "difficulty": "lv3",
     "_reviewed": true,
@@ -777,25 +720,6 @@ const QUESTION_BANK = [
     "answer": 3,
     "answerType": "choice",
     "explanation": "<strong>풀이</strong>\n어떤 세 점도 일직선 위에 없으므로 세 점마다 삼각형 하나가 생긴다.\n$\\binom{10}{3}=120$\n<strong>정답: ④ 120</strong>",
-    "_source": "original"
-  },
-  {
-    "_qid": "R-0013",
-    "difficulty": "lv3",
-    "_reviewed": true,
-    "_type": "combination",
-    "type": "조합",
-    "problem": "9명을 3명, 3명, 3명의 이름이 없는 세 조로 나누는 경우의 수는?",
-    "choices": [
-      "① 280",
-      "② 560",
-      "③ 840",
-      "④ 1120",
-      "⑤ 1680"
-    ],
-    "answer": 0,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\n세 조 내부의 순서와 이름 없는 세 조의 교환을 모두 제거한다.\n$\\frac{9!}{{\\left(3!\\right)}^{3}\\times 3!}=280$\n<strong>정답: ① 280</strong>",
     "_source": "original"
   },
   {
@@ -986,25 +910,6 @@ const QUESTION_BANK = [
     "answer": 4,
     "answerType": "choice",
     "explanation": "<strong>풀이</strong>\n활동비를 낼 세 명을 순서 없이 고른다.\n$\\binom{15}{3}=455$\n<strong>정답: ⑤ 455</strong>",
-    "_source": "original"
-  },
-  {
-    "_qid": "R-0121",
-    "difficulty": "lv2",
-    "_reviewed": true,
-    "_type": "combination",
-    "type": "조합",
-    "problem": "남학생 5명, 여학생 4명 중에서 남학생 2명, 여학생 2명을 뽑는 경우의 수를 구하시오.",
-    "choices": [
-      "① 30",
-      "② 40",
-      "③ 50",
-      "④ 60",
-      "⑤ 80"
-    ],
-    "answer": 3,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\n남학생 2명과 여학생 2명을 독립적으로 선택한다.\n$\\binom{5}{2}\\times \\binom{4}{2}=60$\n<strong>정답: ④ 60</strong>",
     "_source": "original"
   },
   {
@@ -1445,25 +1350,6 @@ const QUESTION_BANK = [
     "_source": "original"
   },
   {
-    "_qid": "R-0537",
-    "difficulty": "lv2",
-    "_reviewed": true,
-    "_type": "combination",
-    "type": "조합",
-    "problem": "남학생 5명, 여학생 4명 중에서 남학생 2명, 여학생 2명을 뽑는 경우의 수를 구하시오.",
-    "choices": [
-      "① 58",
-      "② 60",
-      "③ 61",
-      "④ 64",
-      "⑤ 65"
-    ],
-    "answer": 1,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\n남학생과 여학생을 각각 두 명 고른다.\n$\\binom{5}{2}\\times \\binom{4}{2}=60$\n<strong>정답: ② 60</strong>",
-    "_source": "original"
-  },
-  {
     "_qid": "R-0538",
     "difficulty": "lv3",
     "_reviewed": true,
@@ -1730,25 +1616,6 @@ const QUESTION_BANK = [
     "_source": "original"
   },
   {
-    "_qid": "R-0151",
-    "difficulty": "lv1",
-    "_reviewed": true,
-    "_type": "repeated",
-    "type": "중복순열·조합",
-    "problem": "주사위를 3번 던질 때, 나올 수 있는 모든 눈의 순서가 있는 튜플 $(a, b, c)$의 개수를 구하시오.",
-    "choices": [
-      "① 206",
-      "② 211",
-      "③ 213",
-      "④ 214",
-      "⑤ 216"
-    ],
-    "answer": 4,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\n던지는 순서가 구별되므로 매 시행의 6가지를 곱한다.\n${6}^{3}=216$\n<strong>정답: ⑤ 216</strong>",
-    "_source": "original"
-  },
-  {
     "_qid": "R-0152",
     "difficulty": "lv1",
     "_reviewed": true,
@@ -1841,25 +1708,6 @@ const QUESTION_BANK = [
     "answer": 2,
     "answerType": "choice",
     "explanation": "<strong>풀이</strong>\n일의 자리는 2 또는 4이며 나머지 자리는 각각 4가지이다.\n$4\\times 4\\times 2=32$\n<strong>정답: ③ 32</strong>",
-    "_source": "original"
-  },
-  {
-    "_qid": "R-0159",
-    "difficulty": "lv2",
-    "_reviewed": true,
-    "_type": "repeated",
-    "type": "중복순열·조합",
-    "problem": "방정식 $a + b + c = 8$을 만족하는 양의 정수 해의 개수를 구하시오.",
-    "choices": [
-      "① 16",
-      "② 18",
-      "③ 21",
-      "④ 24",
-      "⑤ 26"
-    ],
-    "answer": 2,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\n각 변수에서 1을 빼면 합이 5인 음이 아닌 정수해이다.\n$\\binom{7}{2}=21$\n<strong>정답: ③ 21</strong>",
     "_source": "original"
   },
   {
@@ -2392,25 +2240,6 @@ const QUESTION_BANK = [
     "answer": 0,
     "answerType": "choice",
     "explanation": "<strong>풀이</strong>\n두 계수를 각각 이항계수로 구해 약분한다.\n$\\frac{\\binom{8}{3}}{\\binom{8}{4}}=\\frac{4}{5}$\n<strong>정답: ① $\\frac{4}{5}$</strong>",
-    "_source": "original"
-  },
-  {
-    "_qid": "R-0187",
-    "difficulty": "lv2",
-    "_reviewed": true,
-    "_type": "binomial",
-    "type": "이항정리",
-    "problem": "$(x + \\frac{1}{x})^6$의 전개식에서 상수항을 구하시오.",
-    "choices": [
-      "① 17",
-      "② 18",
-      "③ 20",
-      "④ 21",
-      "⑤ 22"
-    ],
-    "answer": 2,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\nx와 1/x를 각각 세 번 선택하면 지수가 0이다.\n$\\binom{6}{3}=20$\n<strong>정답: ③ 20</strong>",
     "_source": "original"
   },
   {
@@ -3421,25 +3250,6 @@ const QUESTION_BANK = [
     "_source": "original"
   },
   {
-    "_qid": "R-0501",
-    "difficulty": "lv1",
-    "_reviewed": true,
-    "_type": "prob_basic",
-    "type": "확률 덧셈·곱셈",
-    "problem": "한 개의 주사위를 한 번 던질 때, 3의 배수의 눈이 나올 확률을 구하시오.",
-    "choices": [
-      "① \\(\\dfrac{1}{6}\\)",
-      "② \\(\\dfrac{1}{3}\\)",
-      "③ \\(\\dfrac{1}{2}\\)",
-      "④ \\(\\dfrac{2}{3}\\)",
-      "⑤ \\(\\dfrac{5}{6}\\)"
-    ],
-    "answer": 1,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\n3과 6이 3의 배수이다.\n$\\frac{2}{6}=\\frac{1}{3}$\n<strong>정답: ② \\(\\dfrac{1}{3}\\)</strong>",
-    "_source": "original"
-  },
-  {
     "_qid": "R-0502",
     "difficulty": "lv1",
     "_reviewed": true,
@@ -3494,44 +3304,6 @@ const QUESTION_BANK = [
     "answer": 2,
     "answerType": "choice",
     "explanation": "<strong>풀이</strong>\n두 동전 모두 뒷면이 나오는 여사건을 뺀다.\n$1-{\\left(\\frac{1}{2}\\right)}^{2}=\\frac{3}{4}$\n<strong>정답: ③ \\(\\dfrac{3}{4}\\)</strong>",
-    "_source": "original"
-  },
-  {
-    "_qid": "R-0505",
-    "difficulty": "lv2",
-    "_reviewed": true,
-    "_type": "prob_basic",
-    "type": "확률 덧셈·곱셈",
-    "problem": "한 개의 주사위를 한 번 던질 때, 2 이하의 눈이 나오는 사건을 \\(A\\), 5 이상의 눈이 나오는 사건을 \\(B\\)라 하자. \\(P(A \\cup B)\\)의 값은?",
-    "choices": [
-      "① \\(\\dfrac{1}{3}\\)",
-      "② \\(\\dfrac{1}{2}\\)",
-      "③ \\(\\dfrac{2}{3}\\)",
-      "④ \\(\\dfrac{5}{6}\\)",
-      "⑤ 1"
-    ],
-    "answer": 2,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\nA와 B는 배반이며 합집합은 1,2,5,6이다.\n$\\frac{4}{6}=\\frac{2}{3}$\n<strong>정답: ③ \\(\\dfrac{2}{3}\\)</strong>",
-    "_source": "original"
-  },
-  {
-    "_qid": "R-0506",
-    "difficulty": "lv2",
-    "_reviewed": true,
-    "_type": "prob_basic",
-    "type": "확률 덧셈·곱셈",
-    "problem": "1부터 20까지의 자연수 중에서 하나를 택할 때, 3의 배수 또는 5의 배수인 수를 택할 확률을 \\(\\dfrac{p}{20}\\)이라 하자. \\(p\\)의 값을 구하시오.",
-    "choices": [
-      "① 5",
-      "② 8",
-      "③ 9",
-      "④ 12",
-      "⑤ 14"
-    ],
-    "answer": 2,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\n3의 배수 여섯 개, 5의 배수 네 개, 공통인 15 한 개를 세므로 분자는 9이다.\n$6+4-1=9$\n<strong>정답: ③ 9</strong>",
     "_source": "original"
   },
   {
@@ -3779,25 +3551,6 @@ const QUESTION_BANK = [
     "answer": 2,
     "answerType": "choice",
     "explanation": "<strong>풀이</strong>\n전확률은 (2/5)(1/3)+(3/5)(2/3)=8/15이다. 분자는 8이다.\n<strong>정답: ③ 8</strong>",
-    "_source": "original"
-  },
-  {
-    "_qid": "R-0045",
-    "difficulty": "lv3",
-    "_reviewed": true,
-    "_type": "cond_prob",
-    "type": "조건부 확률",
-    "problem": "어느 공장에서 A 기계는 전체 제품의 60%, B 기계는 40%를 생산한다. A 기계의 불량률은 3%, B 기계의 불량률은 5%이다. 임의로 선택한 제품이 불량품일 때, 그것이 A 기계에서 생산되었을 확률을 구하시오. (기약분수의 분자를 답하시오.)",
-    "choices": [
-      "① 8",
-      "② 9",
-      "③ 10",
-      "④ 11",
-      "⑤ 14"
-    ],
-    "answer": 1,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\n불량품 중 A의 비율은 0.6×0.03/(0.6×0.03+0.4×0.05)=9/19이다.\n<strong>정답: ② 9</strong>",
     "_source": "original"
   },
   {
@@ -4349,25 +4102,6 @@ const QUESTION_BANK = [
     "answer": 1,
     "answerType": "choice",
     "explanation": "<strong>풀이</strong>\n비복원추출에서 두 번째 공이 빨간 확률은 (r/(r+w))((r−1)/(r+w−1))+(w/(r+w))(r/(r+w−1))=r/(r+w)=2/5이다.\n<strong>정답: ② 7</strong>",
-    "_source": "original"
-  },
-  {
-    "_qid": "R-0531",
-    "difficulty": "lv1",
-    "_reviewed": true,
-    "_type": "cond_prob",
-    "type": "조건부 확률",
-    "problem": "두 사건 \\(A\\), \\(B\\)에 대하여 \\(P(A) = \\dfrac{1}{2}\\), \\(P(A \\cap B) = \\dfrac{1}{6}\\)일 때, \\(P(B|A)\\)의 값은?",
-    "choices": [
-      "① \\(\\dfrac{1}{6}\\)",
-      "② \\(\\dfrac{1}{4}\\)",
-      "③ \\(\\dfrac{1}{3}\\)",
-      "④ \\(\\dfrac{1}{2}\\)",
-      "⑤ \\(\\dfrac{2}{3}\\)"
-    ],
-    "answer": 2,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\n교집합의 확률을 A의 확률로 나눈다.\n$\\frac{\\frac{1}{6}}{\\frac{1}{2}}=\\frac{1}{3}$\n<strong>정답: ③ \\(\\dfrac{1}{3}\\)</strong>",
     "_source": "original"
   },
   {
@@ -4960,25 +4694,6 @@ const QUESTION_BANK = [
     "_source": "original"
   },
   {
-    "_qid": "R-0294",
-    "difficulty": "lv3",
-    "_reviewed": true,
-    "_type": "discrete_dist",
-    "type": "이산확률분포",
-    "problem": "확률변수 $X$가 이항분포 $B(n, p)$를 따르고 $E(X) = 6$, $V(X) = 2$일 때, $n$의 값을 구하시오.",
-    "choices": [
-      "① 7",
-      "② 8",
-      "③ 9",
-      "④ 13",
-      "⑤ 14"
-    ],
-    "answer": 2,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\n분산을 기댓값으로 나누면 1−p=1/3이다. p=2/3을 np=6에 대입한다.\n<strong>정답: ③ 9</strong>",
-    "_source": "original"
-  },
-  {
     "_qid": "R-0295",
     "difficulty": "lv3",
     "_reviewed": true,
@@ -5242,25 +4957,6 @@ const QUESTION_BANK = [
     "answer": 2,
     "answerType": "choice",
     "explanation": "<strong>풀이</strong>\n표준화 구간은 −2부터 1이다. 대칭을 이용하여 표의 두 값을 더한다.\n<strong>정답: ③ 0.8185</strong>",
-    "_source": "original"
-  },
-  {
-    "_qid": "R-0061",
-    "difficulty": "lv3",
-    "_reviewed": true,
-    "_type": "normal_dist",
-    "type": "정규분포",
-    "problem": "정규분포 $N(m, \\sigma^2)$을 따르는 확률변수 $X$에 대하여 $P(m - 2\\sigma \\leq X \\leq m + \\sigma)$의 값을 구하시오. (소수점 넷째 자리에서 반올림하여 소수점 셋째 자리까지 구한 후 1000을 곱하여 정수로 답하시오.) (단, $P(0 \\leq Z \\leq 1) = 0.3413$, $P(0 \\leq Z \\leq 2) = 0.4772$)",
-    "choices": [
-      "① 817",
-      "② 818",
-      "③ 819",
-      "④ 821",
-      "⑤ 829"
-    ],
-    "answer": 2,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\n표준화 구간은 −2부터 1이다. 표의 합 0.8185를 소수 셋째 자리까지 반올림하면 0.819이다.\n<strong>정답: ③ 819</strong>",
     "_source": "original"
   },
   {
@@ -6252,25 +5948,6 @@ const QUESTION_BANK = [
     "_source": "original"
   },
   {
-    "_qid": "R-0349",
-    "difficulty": "lv2",
-    "_reviewed": true,
-    "_type": "estimation",
-    "type": "통계적 추정",
-    "problem": "정규분포 $N(m, 10^2)$을 따르는 모집단에서 모평균 $m$을 신뢰도 95%로 추정할 때, 오차한계가 $2$ 이하가 되도록 하려면 표본의 크기 $n$의 최솟값을 구하시오. (단, $z_{0.025} = 1.96$)",
-    "choices": [
-      "① 87",
-      "② 96",
-      "③ 97",
-      "④ 100",
-      "⑤ 107"
-    ],
-    "answer": 2,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\n오차한계 조건을 풀면 n≥96.04이므로 올림한다.\n$\\left\\lceil {\\left(\\frac{1.96\\times 10}{2}\\right)}^{2}\\right\\rceil=97$\n<strong>정답: ③ 97</strong>",
-    "_source": "original"
-  },
-  {
     "_qid": "R-0350",
     "difficulty": "lv2",
     "_reviewed": true,
@@ -7123,25 +6800,6 @@ const QUESTION_BANK = [
     "answer": 2,
     "answerType": "choice",
     "explanation": "<strong>풀이</strong>\n1이 두 번 나올 확률은 C(4,2)(1/6)²(5/6)²=25/216이다.\n<strong>정답: ③ 216</strong>",
-    "_source": "original"
-  },
-  {
-    "_qid": "R-0522",
-    "difficulty": "lv2",
-    "_reviewed": true,
-    "_type": "killer",
-    "type": "복합 킬러",
-    "problem": "확률변수 \\(X\\)가 이항분포 \\(B(n, p)\\)를 따르고, \\(E(X) = 6\\), \\(V(X) = 2\\)일 때, \\(n + p\\)의 값을 \\(\\dfrac{a}{b}\\) (기약분수)라 하자. \\(a\\)의 값을 구하시오.",
-    "choices": [
-      "① 26",
-      "② 27",
-      "③ 28",
-      "④ 29",
-      "⑤ 33"
-    ],
-    "answer": 3,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\nnp=6,np(1−p)=2이므로 p=2/3,n=9이다. 합은 29/3이다.\n<strong>정답: ④ 29</strong>",
     "_source": "original"
   },
   {
