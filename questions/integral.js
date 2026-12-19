@@ -406,7 +406,7 @@ const QUESTION_BANK = [
   {
     "_type": "indefinite",
     "type": "부정적분",
-    "problem": "함수 $f(x) = e^x \\sin x$에 대하여 다음을 만족하는 $F(x)$를 구하시오.\n\n$$\\int_0^{\\pi} f(x) dx = F(\\pi) - F(0)$$\n\n여기서 $F'(x) = f(x)$이고, $F(0) = 0$일 때, $F\\left(\\frac{\\pi}{2}\\right)$의 값은?\n\n(단, $e^x \\sin x$의 부정적분을 구할 때 부분적분을 두 번 사용하며, 계산 과정에서 나타나는 $e^x(a\\sin x + b\\cos x)$ 형태의 식에서 의 값을 활용한다.)",
+    "problem": "함수 $f(x) = e^x \\sin x$에 대하여 다음을 만족하는 $F(x)$를 구하시오.\n\n$$\\int_0^{\\pi} f(x) dx = F(\\pi) - F(0)$$\n\n여기서 $F'(x) = f(x)$이고, $F(0) = 0$일 때, $F\\left(\\frac{\\pi}{2}\\right)$의 값은?",
     "answerType": "choice",
     "choices": [
       "① $\\frac{e^{\\pi/2}}{2}$",
@@ -3340,7 +3340,7 @@ const QUESTION_BANK = [
     "answer": 3,
     "answerType": "choice",
     "choices": [
-      "① $\\frac{8}{4}$",
+      "① $\\frac{4}{3}$",
       "② $\\frac{6}{3}$",
       "③ $\\frac{7}{3}$",
       "④ $\\frac{8}{3}$",
