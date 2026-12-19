@@ -1,4 +1,4 @@
-// 수능수학 확률과통계 문제은행 — 365문제 (정밀검증 완료)
+// 수능수학 확률과통계 문제은행 — 363문제 (정밀검증 완료)
 const QUESTION_BANK = [
   {
     "_qid": "R-0001",
@@ -4732,25 +4732,6 @@ const QUESTION_BANK = [
     "_source": "original"
   },
   {
-    "_qid": "R-0297",
-    "difficulty": "lv4",
-    "_reviewed": true,
-    "_type": "discrete_dist",
-    "type": "이산확률분포",
-    "problem": "확률변수 $X$의 확률생성함수가 $G(t) = E(t^X) = \\left(\\frac{1}{3} + \\frac{2t}{3}\\right)^5$일 때, $V(X)$의 값은?",
-    "choices": [
-      "① 2/9",
-      "② 10/9",
-      "③ 5/3",
-      "④ 20/9",
-      "⑤ 10/3"
-    ],
-    "answer": 1,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\n생성함수를 이항정리로 전개하면 X는 B(5,2/3)를 따르므로 분산 공식을 적용한다.\n$5\\times \\frac{2}{3}\\times \\frac{1}{3}=\\frac{10}{9}$\n<strong>정답: ② 10/9</strong>",
-    "_source": "original"
-  },
-  {
     "_qid": "R-0298",
     "difficulty": "lv4",
     "_reviewed": true,
@@ -6686,25 +6667,6 @@ const QUESTION_BANK = [
     "answer": 3,
     "answerType": "choice",
     "explanation": "<strong>풀이</strong>\n열 개 중 다섯 개가 성공인 집단에서 세 개를 비복원추출하는 분포이다. 각 추출 위치의 성공확률이 1/2이므로 기대 성공 수는 3/2이다.\n$8\\times \\frac{3}{2}=12$\n<strong>정답: ④ 12</strong>",
-    "_source": "original"
-  },
-  {
-    "_qid": "R-0398",
-    "difficulty": "lv4",
-    "_reviewed": true,
-    "_type": "killer",
-    "type": "복합 킬러",
-    "problem": "양의 정수 $n$에 대하여 $(1+x)^n$의 전개식에서 $x^2$의 계수를 $a_n$이라 하자. $\\sum_{n=2}^{\\infty} \\frac{a_n}{2^n}$의 값을 구하시오.",
-    "choices": [
-      "① -3",
-      "② -2",
-      "③ 0",
-      "④ 2",
-      "⑤ 3"
-    ],
-    "answer": 3,
-    "answerType": "choice",
-    "explanation": "<strong>풀이</strong>\na_n=C(n,2)이다. 1/2의 거듭제곱급수의 세제곱을 전개하면 t²/(1−t)³에서 t^n의 계수는 합이 n−2인 음이 아닌 정수 세 개의 개수 C(n,2)이다. 따라서 Σ C(n,2)t^n=t²/(1−t)³이며 t=1/2를 대입하면 2이다.\n<strong>정답: ④ 2</strong>",
     "_source": "original"
   },
   {
