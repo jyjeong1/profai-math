@@ -11,7 +11,7 @@ import time
 import random
 from datetime import date, datetime
 import firebase_admin
-from firebase_admin import credentials, auth as fb_auth
+from firebase_admin import credentials, auth as fb_auth, firestore as fb_firestore
 
 PORT = int(os.environ.get('PORT', 8080))
 SERVER_API_KEY = os.environ.get('CLAUDE_API_KEY', '')
@@ -105,14 +105,16 @@ def check_rate_limit(uid):
     usage_tracker[today][uid] = count + 1
     return True
 
-# Firebase Admin SDK 초기화 (SSO용)
+# Firebase Admin SDK 초기화 (SSO + Firestore)
+_fs_db = None
 _fb_cred_json = os.environ.get('FIREBASE_SERVICE_ACCOUNT', '')
 if _fb_cred_json:
     try:
         import json as _json
         _cred = credentials.Certificate(_json.loads(_fb_cred_json))
         firebase_admin.initialize_app(_cred)
-        print("✅ Firebase Admin SDK 초기화 완료")
+        _fs_db = fb_firestore.client()
+        print("✅ Firebase Admin SDK + Firestore 초기화 완료")
     except Exception as e:
         print(f"⚠️ Firebase Admin SDK 초기화 실패: {e}")
 
@@ -254,23 +256,63 @@ class AppHandler(http.server.SimpleHTTPRequestHandler):
             body = self.rfile.read(content_length)
             data = json.loads(body) if body else {}
             qid = data.get('qid', '')
+            reason = data.get('reason', '')
+            uid = data.get('uid', '')
+            subject = data.get('subject', '')
             if qid:
-                # 신고 카운트 증가
-                if not hasattr(self, '_report_counts'):
-                    type(self)._report_counts = {}
-                counts = type(self)._report_counts
-                counts[qid] = counts.get(qid, 0) + 1
-                count = counts[qid]
+                count = 0
                 disabled = False
+                try:
+                    if _fs_db:
+                        # Firestore에 신고 기록 저장
+                        report_ref = _fs_db.collection('question_reports').document(qid)
+                        report_doc = report_ref.get()
+                        if report_doc.exists:
+                            report_data = report_doc.to_dict()
+                            count = report_data.get('count', 0) + 1
+                            reports = report_data.get('reports', [])
+                        else:
+                            count = 1
+                            reports = []
+                        reports.append({
+                            'uid': uid,
+                            'reason': reason,
+                            'subject': subject,
+                            'timestamp': fb_firestore.SERVER_TIMESTAMP,
+                        })
+                        report_ref.set({
+                            'qid': qid,
+                            'count': count,
+                            'reports': reports,
+                            'lastReported': fb_firestore.SERVER_TIMESTAMP,
+                            'disabled': count >= 3,
+                        })
+                    else:
+                        # Firestore 없으면 메모리 폴백
+                        if not hasattr(type(self), '_report_counts'):
+                            type(self)._report_counts = {}
+                        counts = type(self)._report_counts
+                        counts[qid] = counts.get(qid, 0) + 1
+                        count = counts[qid]
+                except Exception as e:
+                    print(f"⚠️ 신고 Firestore 저장 실패: {e}")
+                    if not hasattr(type(self), '_report_counts'):
+                        type(self)._report_counts = {}
+                    counts = type(self)._report_counts
+                    counts[qid] = counts.get(qid, 0) + 1
+                    count = counts[qid]
+
                 # 3건 이상이면 비활성화
                 if count >= 3:
-                    for q in question_bank:
-                        if q.get('_qid') == qid:
-                            q['_disabled'] = True
-                            q['_disabledReason'] = f'신고 {count}건 누적'
-                            disabled = True
-                            print(f"⚠️ 문제 비활성화: {qid} (신고 {count}건)")
-                            break
+                    for sd in subject_data.values():
+                        for q in sd['bank']:
+                            if q.get('_qid') == qid:
+                                q['_disabled'] = True
+                                q['_disabledReason'] = f'신고 {count}건 누적'
+                                disabled = True
+                                print(f"⚠️ 문제 비활성화: {qid} (신고 {count}건)")
+                                break
+
                 self.send_response(200)
                 self.send_header('Content-Type', 'application/json')
                 self.send_header('Access-Control-Allow-Origin', '*')
