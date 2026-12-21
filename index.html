@@ -22,6 +22,7 @@
 // 과목 선택 (URL ?subject=probstat)
 const _urlParams = new URLSearchParams(window.location.search);
 const CURRENT_SUBJECT = _urlParams.get('subject') || 'probstat';
+const _isDemo = _urlParams.get('demo') === '1';
 const QUESTION_BANK = [];
 </script>
 <script>
@@ -945,6 +946,8 @@ let state = {
   hasServerKey: false,
   isPremium: localStorage.getItem(ukey('isPremium_probstat')) === 'true',
 };
+
+if (_isDemo) { state.isPremium = true; }
 
 // ═══════════════════════════════════════
 // 성취 배지 시스템
@@ -2555,7 +2558,7 @@ function selectChoice(index) {
 }
 
 function logResponse(q, correct) {
-  if (!fbUser || !db) return;
+  if (_isDemo || !fbUser || !db) return;
   try {
     const timeSpent = calcTimer(q) - Math.max(state.timerSeconds || 0, 0);
     db.collection('users').doc(fbUser.uid)
@@ -2810,7 +2813,7 @@ function getWrongNotes() {
 }
 
 function syncWrongNotesToFirestore(notes) {
-  if (!fbUser || !db) return;
+  if (_isDemo || !fbUser || !db) return;
   try {
     db.collection('users').doc(fbUser.uid).set({
       wrongNotes: notes.slice(0, 100)
