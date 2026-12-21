@@ -2944,6 +2944,10 @@ function closeWrongDetail() {
 
 function retryWrongQuestion() {
   if (currentWrongIndex < 0) return;
+  if (!state.isPremium && !isMaster) {
+    document.getElementById('paymentModal').classList.add('active');
+    return;
+  }
   const notes = getWrongNotes();
   const note = notes[currentWrongIndex];
 
